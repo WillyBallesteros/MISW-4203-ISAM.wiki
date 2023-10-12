@@ -1,3 +1,4 @@
+## Proyecto Vinilos - Versión móvil
 ### Integrantes
 
 | Nombre             | Correo                   |
@@ -6,8 +7,6 @@
 |William Ballesteros  | w.ballesteros@uniandes.edu.co |
 |Luis Daniel Angel   | l.angelb@uniandes.edu.co |
 |Oscar Ramirez | o.ramirezb@uniandes.edu.co |
-
-## Proyecto Vinilos - Versión móvil
 
 ### Iteraciones
 * [Inception](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Inception)
