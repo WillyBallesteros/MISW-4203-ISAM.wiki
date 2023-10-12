@@ -1,5 +1,5 @@
 #### Iteraciones
-* [Inception](https://grupo11.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
-* [Sprint 1](https://miro.com/app/board/uXjVMuR-CQ4=/?share_link_id=16085761722)
-* [Sprint 2](https://miro.com/app/board/uXjVMsy0aYE=/)
-* [Sprint 3](https://miro.com/app/board/uXjVMsy0aYE=/)
+* [Inception](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Inception)
+* [Sprint 1](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Sprint-1)
+* [Sprint 2](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Sprint-2)
+* [Sprint 3](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Sprint-3)
