@@ -10,7 +10,7 @@
 
 ### Acuerdos de trabajo
 * Las reuniones obligatorias son Martes y Jueves 19:30 horas. Si la entrega lo amerita, se coordinan reuniones extra para el fin de semana.
-* Se utiliza la metodología de desarrollo ágil gestionando las ramas con GitFlow.
+* Se utiliza la metodología de desarrollo ágil, utilizando GitFlow para la gestión de ramas.
 * Se acuerda cumplir las tareas asignadas e informar con anterioridad cualquier bloqueo que se presente.
 * La herramienta principal de comunicación es Slack y en el caso de requerir grabar la reunión, se utiliza Teams.
 
