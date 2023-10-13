@@ -15,6 +15,7 @@
 * La herramienta principal de comunicación es Slack y en el caso de requerir grabar la reunión, se utiliza Teams.
 
 ### Flujo de trabajo
+* [Historias de usuario](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Historias-de-usuario#historias-de-usuario)
 * [Tablero](https://github.com/users/WillyBallesteros/projects/1)
 * [Backlog](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Backlog)
 * [Issues](https://github.com/WillyBallesteros/MISW-4203-ISAM/issues)
