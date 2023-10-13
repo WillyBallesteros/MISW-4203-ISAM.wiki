@@ -16,7 +16,7 @@
 
 ### Flujo de trabajo
 * [Tablero](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Inception)
-* [Backlog](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Inception)
+* [Backlog](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Backlog)
 * [Issues](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Inception)
 
 ### Iteraciones
