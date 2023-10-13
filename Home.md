@@ -15,9 +15,9 @@
 * La herramienta principal de comunicación es Slack y en el caso de requerir grabar la reunión, se utiliza Teams.
 
 ### Flujo de trabajo
-* [Tablero](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Inception)
+* [Tablero](https://github.com/users/WillyBallesteros/projects/1)
 * [Backlog](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Backlog)
-* [Issues](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Inception)
+* [Issues](https://github.com/WillyBallesteros/MISW-4203-ISAM/issues)
 
 ### Iteraciones
 * [Inception](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Iteraciones-%E2%80%90-Inception)
