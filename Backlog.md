@@ -1,4 +1,4 @@
-## Historias de usuario
+## Backlog
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
