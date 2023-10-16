@@ -1,4 +1,7 @@
 ## Proyecto Vinilos - Versión móvil
+
+Acta de reunión.
+
 ### Integrantes
 
 | Nombre             | Correo                   |
