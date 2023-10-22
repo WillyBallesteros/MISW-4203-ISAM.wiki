@@ -9,4 +9,4 @@
 * [Issues](https://github.com/WillyBallesteros/MISW-4203-ISAM/issues)
 
 ## Diseño de UX/UI
-* [Prototipo digital navegable](https://www.figma.com/file/9uBcA58XrqDMych0CIChmp/App-Mobile-MISO?type=design&node-id=2%3A0&mode=design&t=zMNtf7O7y6RZBsDY-1)
+* [Prototipo digital navegable](https://www.figma.com/file/V78LCItZu6frLBfTEPR3d0/MisoMovil?type=design&node-id=0-1&mode=design&t=SEh5z5vXMbYksH74-0)
