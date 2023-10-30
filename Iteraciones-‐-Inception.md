@@ -10,3 +10,6 @@
 
 ## Diseño de UX/UI
 * [Prototipo digital navegable](https://www.figma.com/file/V78LCItZu6frLBfTEPR3d0/MisoMovil?type=design&node-id=0-1&mode=design&t=SEh5z5vXMbYksH74-0)
+
+## Retrospectiva
+* [Imagen de la retrospectiva]()
