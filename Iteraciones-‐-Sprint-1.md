@@ -20,5 +20,6 @@
 <img width="829" alt="Screenshot 2023-11-05 at 17 34 19" src="https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/8509f119-e795-4d39-b131-798c0f9d8f0a">
 
 ### Diagrama de componentes
+<img width="444" alt="Screenshot 2023-11-05 at 17 53 49" src="https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/c3b9ef82-c926-4d5e-8bbd-7cab09d239b6">
 
 ## Estratégia de pruebas
