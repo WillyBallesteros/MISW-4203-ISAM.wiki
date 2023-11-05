@@ -6,9 +6,9 @@
 
 ## Minuta reuniones
 
-[Minuta reunión 3](URL_DEL_ENLACE_DELA_MINUTA)
+[Minuta reunión 3](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13260845/MINUTA.DE.REUNION.003.pdf)
 
-[Minuta reunión 4](URL_DEL_ENLACE_DELA_MINUTA)
+[Minuta reunión 4](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13260844/MINUTA.DE.REUNION.004.pdf)
 
 ## Diseño Arquitectónico
 
