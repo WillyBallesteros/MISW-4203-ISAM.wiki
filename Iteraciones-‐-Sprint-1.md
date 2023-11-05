@@ -13,7 +13,11 @@
 ## Diseño Arquitectónico
 
 ### Diagrama de clases
+
 ### Diagrama de paquetes
+
+<img width="834" alt="Screenshot 2023-11-05 at 17 04 34" src="https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/d6cb817c-9962-429a-ab3e-25ed3a4bba87">
+
 ### Diagrama de componentes
 
 ## Estratégia de pruebas
