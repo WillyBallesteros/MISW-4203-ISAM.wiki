@@ -13,10 +13,11 @@
 ## Diseño Arquitectónico
 
 ### Diagrama de clases
+<img width="684" alt="Screenshot 2023-11-05 at 17 40 23" src="https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/1aeaf2d0-6e42-4536-be00-b667c025ca3c">
+
 
 ### Diagrama de paquetes
-
-<img width="834" alt="Screenshot 2023-11-05 at 17 04 34" src="https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/d6cb817c-9962-429a-ab3e-25ed3a4bba87">
+<img width="829" alt="Screenshot 2023-11-05 at 17 34 19" src="https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/8509f119-e795-4d39-b131-798c0f9d8f0a">
 
 ### Diagrama de componentes
 
