@@ -12,6 +12,23 @@
 
 ## Diseño Arquitectónico
 
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/69551496-6090-4fcd-9eac-07b06a50d0c4)
+
+
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/8b07fde2-35b7-42b5-9b89-d94c0ab48c6b)
+
+
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/21e7f0af-f70f-476c-9525-c2b3f58679e9)
+
+
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/4d2c9f05-bfe5-4bbe-8183-721e8b2b19e9)
+
+
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/f2ed8538-0f95-4b04-bcdc-03567caa7acc)
+
+
+
+
 ### Diagrama de clases
 <img width="684" alt="Screenshot 2023-11-05 at 17 40 23" src="https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/1aeaf2d0-6e42-4536-be00-b667c025ca3c">
 
