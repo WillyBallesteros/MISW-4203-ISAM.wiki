@@ -13,9 +13,9 @@
 
 ## Minuta reuniones
 
-* [Minuta reunión 1]()
+* [Minuta reunión 1](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13261536/MINUTA.DE.REUNION.001.pdf)
 
-* [Minuta reunión 2]()
+* [Minuta reunión 2](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13261537/MINUTA.DE.REUNION.002.pdf)
 
 ## Retrospectiva
 * [Retrospectiva](Retrospectiva-Inception)
