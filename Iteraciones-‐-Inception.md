@@ -13,9 +13,9 @@
 
 ## Minuta reuniones
 
-[Minuta reunión 1]()
+* [Minuta reunión 1]()
 
-[Minuta reunión 2]()
+* [Minuta reunión 2]()
 
 ## Retrospectiva
 * [Retrospectiva](Retrospectiva-Inception)
