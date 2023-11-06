@@ -1,8 +1,5 @@
 ## Proyecto Vinilos - Versión móvil
 
-[MINUTA DE REUNIÓN 001.pdf](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/12911356/MINUTA.DE.REUNION.001.pdf)
-
-
 ### Integrantes
 
 | Nombre             | Correo                   |
