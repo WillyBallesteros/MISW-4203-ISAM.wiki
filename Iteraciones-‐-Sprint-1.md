@@ -2,7 +2,7 @@
 
 ## APK
 
-[Descargar APK](URL_DEL_ENLACE_DEL_ARCHIVO_APK)
+[Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/EcTol6JZ_MlEs4GcQVRUjnYBwhBlUpK9J3y4w9T1MZLDyA?e=hLWeek)
 
 ## Minuta reuniones
 
