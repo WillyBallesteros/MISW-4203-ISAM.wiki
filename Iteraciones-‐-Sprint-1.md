@@ -41,4 +41,4 @@
 
 ## Estrategia de pruebas
 
-[Estrategia de pruebas](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13261489/Estrategia.de.pruebas.Vynils.pdf)
+[Descargar estrategia de pruebas](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13261489/Estrategia.de.pruebas.Vynils.pdf)
