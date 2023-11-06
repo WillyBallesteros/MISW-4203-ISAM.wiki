@@ -2,13 +2,13 @@
 
 ## APK
 
-[Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/EcTol6JZ_MlEs4GcQVRUjnYBwhBlUpK9J3y4w9T1MZLDyA?e=hLWeek)
+* [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/EcTol6JZ_MlEs4GcQVRUjnYBwhBlUpK9J3y4w9T1MZLDyA?e=hLWeek)
 
 ## Minuta reuniones
 
-[Minuta reunión 3](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13260845/MINUTA.DE.REUNION.003.pdf)
+* [Minuta reunión 3](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13260845/MINUTA.DE.REUNION.003.pdf)
 
-[Minuta reunión 4](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13260844/MINUTA.DE.REUNION.004.pdf)
+* [Minuta reunión 4](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13260844/MINUTA.DE.REUNION.004.pdf)
 
 ## Diseño Arquitectónico
 
@@ -41,4 +41,4 @@
 
 ## Estrategia de pruebas
 
-[Descargar estrategia de pruebas](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13261489/Estrategia.de.pruebas.Vynils.pdf)
+* [Documento estrategia de pruebas](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13261489/Estrategia.de.pruebas.Vynils.pdf)
