@@ -47,3 +47,7 @@
 ### Configuración Run/Debug
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/74012624-8536-4b83-9661-8a92bd5205c5)
 
+### Retrospectiva
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/b30fbf24-6c28-43e4-bd14-b6159dc3b4ce)
+
+
