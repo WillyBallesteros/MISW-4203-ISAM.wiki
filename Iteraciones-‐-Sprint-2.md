@@ -1,5 +1,11 @@
 # Sprint 2
 
+## Gráfica de velocidad Sprint 1
+
+## Retrospectiva Sprint 1
+
+* [Descargar retrospectiva]()
+
 ## APK
 
 * [Descargar APK](https://github.com/WillyBallesteros/MISW-4203-ISAM/raw/develop/app-release.apk)
