@@ -4,7 +4,7 @@
 
 ## APK
 
-* [Descargar APK](https://github.com/WillyBallesteros/MISW-4203-ISAM/raw/develop/app-release.apk)
+* [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/ESfuwxnuta9HmO5MzSNqbcMB5UVvZulP3j99UGlqLZs7xA?e=OmDSiN)
 
 ## Minuta reuniones
 
