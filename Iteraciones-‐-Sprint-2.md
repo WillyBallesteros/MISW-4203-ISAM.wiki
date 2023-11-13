@@ -12,7 +12,7 @@
 
 ## Minuta reuniones
 
-* [Minuta reunión 5]()
+* [Minuta reunión 5](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13329568/MINUTA.DE.REUNION.005.pdf)
 
 * [Minuta reunión 6]()
 
