@@ -51,11 +51,12 @@
 
 El equipo de trabajo realizó cada una de las historias de usuario asignadas, en general se realizaron las sesiones de revisión mínimas programadas lo que generó que algunas preguntas se llevaran al equipo hacia el final del sprint ocasionando un leve incremento de trabajo hacia el final del sprint, por otro lado se debió realizar un refactor de la estructura inicial del proyecto para alinear la ejecución de las pruebas, esto forjó un trabajo manual y delicado que fue realizado de manera correcta.
 
-Como puntos de atención y para mejorar, el equipo acuerda: realizar reuniones de seguimiento mas seguido, revisar en mayor detalle los requerimientos de la entrega, profundizar en el framework de pruebas espresso.
+Como puntos de atención y para mejorar, el equipo acuerda: realizar reuniones de seguimiento mas seguido, revisar en mayor detalle los requerimientos de la entrega, profundizar en el framework de pruebas Espresso.
 
 El equipo está tranquilo porque, con las historias desarrolladas se ha logrado un gran avance en el desarrollo y esta optimista de entregar todas las historias a tiempo.
 
-Retrospectiva Estrella de mar:
+* [Consultar retrospectiva](https://miro.com/app/board/uXjVNPqCHbk=/)
+
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/b30fbf24-6c28-43e4-bd14-b6159dc3b4ce)
 
 
