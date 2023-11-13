@@ -4,7 +4,7 @@
 
 ## Retrospectiva Sprint 1
 
-* [Descargar retrospectiva]()
+* [Consultar retrospectiva](https://miro.com/app/board/uXjVNPqCHbk=/)
 
 ## APK
 
