@@ -2,10 +2,6 @@
 
 ## Gráfica de velocidad Sprint 1
 
-## Retrospectiva Sprint 1
-
-* [Consultar retrospectiva](https://miro.com/app/board/uXjVNPqCHbk=/)
-
 ## APK
 
 * [Descargar APK](https://github.com/WillyBallesteros/MISW-4203-ISAM/raw/develop/app-release.apk)
