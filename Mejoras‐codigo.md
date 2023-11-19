@@ -62,6 +62,8 @@ w: file:///C:/proyectos/Q4/Moviles/otros/borrrar/MISW-4203-ISAM/AndroidApp/app/s
 
 ### Code Análisis
 
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/c91ba890-89ba-450b-a3a5-6ce5363fcc04)
+
 
 C:\proyectos\Q4\Moviles\code\MISW-4203-ISAM\AndroidApp\app\src\main\java\com\example\vinyls_equipo_16\ui\CollectorDetailFragment.kt
 Warning:(3, 1) Unused import directive
