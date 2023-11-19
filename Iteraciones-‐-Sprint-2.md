@@ -51,6 +51,8 @@
 
 ## Firebase Testlab
 
+TestLab nos permite realizar pruebas Robo (pruebas de reconocimiento aleatorias) donde se exploran las vistas de la aplicación simulando una interacción con un usuario, a continuación los resultados:
+
 * Pruebas Robo
 
 ![image](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124006134/1b47b9c1-94b9-463b-8cbc-a73057960c6c)
