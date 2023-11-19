@@ -49,3 +49,13 @@
 ### Configuración Run/Debug
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/74012624-8536-4b83-9661-8a92bd5205c5)
 
+## Firebase Testlab
+
+* Pruebas Robo
+
+![image](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124006134/1b47b9c1-94b9-463b-8cbc-a73057960c6c)
+
+* [Capturas de pantalla - Pixel 5, nivel de API 30](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13404557/vinilos-16.-.Prueba.Robo.Pixel.5.nivel.de.API.30.-.Firebase.console.-.capturas.de.pantalla.pdf)
+
+* [Video - Pixel 5, nivel de API 30](https://uniandes-my.sharepoint.com/:v:/g/personal/l_angelb_uniandes_edu_co/EYHdZyu1F_9JpOcW5F8SGykBzuoGNsu8cDWfgfkJ3q19IQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=IMtCU2)
+Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Universidad de los Andes.
