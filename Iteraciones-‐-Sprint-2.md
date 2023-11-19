@@ -2,6 +2,9 @@
 
 ## Gráfica de velocidad Sprint 1
 
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/5b374886-1721-480f-93b4-eed8243bda13)
+
+
 ## APK
 
 * [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/ESfuwxnuta9HmO5MzSNqbcMB5UVvZulP3j99UGlqLZs7xA?e=OmDSiN)
