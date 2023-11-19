@@ -4,7 +4,7 @@ A continuación se realacionan las mejoras al código sugeridas por diferentes h
 
 ### Compilador:
 
-> Task :app:compileDebugKotlin
+Task :app:compileDebugKotlin
 w: file:///C:/proyectos/Q4/Moviles/otros/borrrar/MISW-4203-ISAM/AndroidApp/app/src/main/java/com/example/vinyls_equipo_16/network/NetworkServiceAdapter.kt:98:45 Variable 'trackItem' initializer is redundant
 w: file:///C:/proyectos/Q4/Moviles/otros/borrrar/MISW-4203-ISAM/AndroidApp/app/src/main/java/com/example/vinyls_equipo_16/network/NetworkServiceAdapter.kt:128:45 Variable 'albumItem' initializer is redundant
 w: file:///C:/proyectos/Q4/Moviles/otros/borrrar/MISW-4203-ISAM/AndroidApp/app/src/main/java/com/example/vinyls_equipo_16/network/NetworkServiceAdapter.kt:143:45 Variable 'prizeItem' initializer is redundant
