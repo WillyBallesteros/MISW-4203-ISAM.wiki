@@ -4,7 +4,7 @@
 
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/af736b6c-3c59-490b-891a-56b17c06917f)
 
-En el sprint 1, el grupo se caracterizó por trabajo constante, reuniones de seguimiento y alineación con el trabajo realizado, se presentaron algunos retrasos mínimos en el desarrollo planeado debido a la introducción de la tecnología Android y el lenguaje de programación kotlin, sin embargo, se logró el desarrollo del backlog paneado y dejar las bases de las siguientes historias.
+En el sprint 1, el grupo se caracterizó por trabajo constante, reuniones de seguimiento y alineación con el trabajo realizado, se presentaron algunos retrasos mínimos en el desarrollo planeado debido a la introducción de la tecnología Android y el lenguaje de programación kotlin, sin embargo, se lograron los objetivos del sprint planeado y se dejaron las bases para las siguientes historias de usuario que están en el backlog.
 
 ## APK
 
