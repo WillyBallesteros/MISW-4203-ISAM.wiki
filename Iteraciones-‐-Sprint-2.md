@@ -2,7 +2,7 @@
 
 ## Gráfica de velocidad Sprint 1
 
-![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/5b374886-1721-480f-93b4-eed8243bda13)
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/eff80210-df58-41d2-93c1-23fb04a630c0)
 
 
 ## APK
