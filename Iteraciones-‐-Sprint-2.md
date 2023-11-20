@@ -23,7 +23,7 @@ En el sprint 1, el grupo se caracterizó por trabajo constante, reuniones de seg
 
 ## Microoptimizaciones
 
-[Microoptimizaciones](Mejoras%E2%80%90codigo)
+* [Microoptimizaciones](Mejoras%E2%80%90codigo)
 
 
 ## Diseño Arquitectónico
