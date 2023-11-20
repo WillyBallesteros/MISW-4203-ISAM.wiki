@@ -1,11 +1,14 @@
 ## Mejoras al código
 
-A continuación se realacionan las mejoras al código sugeridas por diferentes herramientas android, entre ellas algunas lint y compilador
-
-
 Los cambios se realizaron en el branch:
 
 feature/sprint2/mejoras-codigo
+
+
+A continuación se realacionan las mejoras al código sugeridas por diferentes herramientas android, entre ellas algunas lint y compilador
+
+Principalmente se realizaron ajustes en los imports de los archivos kotlin que no se estaban utilizando, variables inicializadas que es necesario, eliminación de variables no utilizadas, en archivos xml, algunos tags para complementar la navegabilidad.
+
 
 
 ### Compilador:
