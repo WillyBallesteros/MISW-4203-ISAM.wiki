@@ -57,7 +57,7 @@ En el sprint 1, el grupo se caracterizó por trabajo constante, reuniones de seg
 
 ## Estrategia de pruebas
 
-* [Descargar estrategia de pruebas]()
+* [Descargar estrategia de pruebas](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13261489/Estrategia.de.pruebas.Vynils.pdf)
 
 
 ### Configuración Run/Debug
