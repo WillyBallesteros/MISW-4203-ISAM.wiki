@@ -15,6 +15,10 @@
 
 * [Minuta reunión 6]()
 
+## Reporte perfilamiento app
+
+* [Descargar reporte](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13405270/Reporte.perfilamiento.app.Vynilos.pdf)
+
 ## Diseño Arquitectónico
 
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/69551496-6090-4fcd-9eac-07b06a50d0c4)
