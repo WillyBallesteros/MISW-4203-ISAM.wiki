@@ -12,9 +12,10 @@ En el sprint 1, el grupo se caracterizó por trabajo constante, reuniones de seg
 
 ## Minuta reuniones
 
-* [Minuta reunión 5](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13329568/MINUTA.DE.REUNION.005.pdf)
+* [Minuta reunión 5](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13405363/MINUTA.DE.REUNION.005.pdf)
 
-* [Minuta reunión 6]()
+* [Minuta reunión 6](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13405362/MINUTA.DE.REUNION.006.pdf)
+
 
 ## Reporte perfilamiento app
 
