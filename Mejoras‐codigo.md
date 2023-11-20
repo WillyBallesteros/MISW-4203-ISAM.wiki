@@ -1,11 +1,15 @@
 ## Mejoras al código
 
+En el código de la aplicación se implemento la clase RecyclerView que se utiliza para mostrar grandes conjuntos de datos de manera eficiente en una interfaz de usuario, para las imágenes se utilizo la biblioteca Glide que es utilizada para carga y visualización de imágenes en Android que se utiliza para simplificar y mejorar la carga eficiente de imágenes en aplicaciones desarrolladas para el ecosistema Android y finalmente se implementaron corutinas en la parte de obtención de la información para la aplicación.
+
+
+A continuación se realacionan las mejoras al código sugeridas por diferentes herramientas android, entre ellas algunas lint y compilador
+
 Los cambios se realizaron en el branch:
 
 feature/sprint2/mejoras-codigo
 
 
-A continuación se realacionan las mejoras al código sugeridas por diferentes herramientas android, entre ellas algunas lint y compilador
 
 Principalmente se realizaron ajustes en los imports de los archivos kotlin que no se estaban utilizando, variables inicializadas que es necesario, eliminación de variables no utilizadas, en archivos xml, algunos tags para complementar la navegabilidad.
 
