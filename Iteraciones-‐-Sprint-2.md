@@ -8,7 +8,7 @@ En el sprint 1, el grupo se caracterizó por trabajo constante, reuniones de seg
 
 ## APK
 
-* [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/ESfuwxnuta9HmO5MzSNqbcMB5UVvZulP3j99UGlqLZs7xA?e=OmDSiN)
+* [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/ERRCxJMqyqBIjmCWXuiJwuwB9Qk6vP8CjZGNIWXMMVeviw?e=z8o2JQ)
 
 ## Minuta reuniones
 
