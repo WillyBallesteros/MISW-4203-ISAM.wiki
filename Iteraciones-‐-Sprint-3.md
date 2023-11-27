@@ -12,7 +12,14 @@ TBD
 
 ## Minuta reuniones
 
-* [MINUTA DE REUNION 007.pdf](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13469445/MINUTA.DE.REUNION.007.pdf)
+* [Minuta reunión 7](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13469445/MINUTA.DE.REUNION.007.pdf)
+
+* [Minuta reunión 8]()
+
+
+## Reporte perfilamiento app
+
+* [Descargar reporte]()
 
 ## Retrospectiva
 
@@ -57,4 +64,17 @@ https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
 
 ### Configuración Run/Debug
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/74012624-8536-4b83-9661-8a92bd5205c5)
+
+## Firebase Testlab (Extra)
+
+TestLab nos permite realizar pruebas Robo (pruebas de reconocimiento aleatorias) donde se exploran las vistas de la aplicación simulando una interacción con un usuario, a continuación los resultados:
+
+* Pruebas Robo
+
+* Falta imagen
+
+* [Capturas de pantalla - Pixel 5, nivel de API 30]()
+
+* [Video - Pixel 5, nivel de API 30]()
+Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Universidad de los Andes.
 
