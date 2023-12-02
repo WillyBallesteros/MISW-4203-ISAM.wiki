@@ -23,7 +23,7 @@ TBD
 
 ## Microoptimizaciones
 
-* [Microoptimizaciones](Mejoras%E2%80%90codigo)
+* [Microoptimizaciones]()
 
 ## Retrospectiva
 
