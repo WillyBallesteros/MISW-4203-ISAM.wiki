@@ -2,7 +2,7 @@
 
 ## Gráfica de velocidad Sprint 2
 
-TBD
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/36f91e35-4ffe-4c21-86bb-d682296b68a5)
 
 
 
