@@ -22,7 +22,7 @@
 
 ## Microoptimizaciones
 
-* [Microoptimizaciones]()
+* [Microoptimizaciones](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Mejoras-en-el-codigo-Sprint-3)
 
 ## Retrospectiva
 
