@@ -12,7 +12,7 @@ TBD
 
 ## Minuta reuniones
 
-* [Minuta reunión 7](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13469445/MINUTA.DE.REUNION.007.pdf)
+* [Minuta reunión 7](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13537336/MINUTA.DE.REUNION.007.pdf)
 
 * [Minuta reunión 8]()
 
