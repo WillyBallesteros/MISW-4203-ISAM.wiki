@@ -8,7 +8,7 @@
 
 ## APK
 
-* [Descargar APK](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/EfeSIrmvwfZFs1ti6OOBh7MBRFjRz9zHMr7Uv3vcXTB2lw?e=P82wr0)
+* [Descargar APK](https://github.com/WillyBallesteros/MISW-4203-ISAM/blob/develop/app-release.apk)
 
 ## Minuta reuniones
 
