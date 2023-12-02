@@ -26,7 +26,7 @@
 
 ## Buenas prácticas
 
-* [BuenasPracticas]()
+* [Buenas Practicas](Buenas-Pr%C3%A1cticas)
 
 ## Retrospectiva
 
