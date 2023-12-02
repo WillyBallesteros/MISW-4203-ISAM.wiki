@@ -14,8 +14,7 @@ TBD
 
 * [Minuta reunión 7](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13537336/MINUTA.DE.REUNION.007.pdf)
 
-* [Minuta reunión 8]()
-
+* [Minuta reunión 8](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13537352/MINUTA.DE.REUNION.008.pdf)
 
 ## Reporte perfilamiento app
 
