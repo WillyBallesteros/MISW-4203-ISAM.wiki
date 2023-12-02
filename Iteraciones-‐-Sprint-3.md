@@ -21,6 +21,10 @@ TBD
 
 * [Descargar reporte]()
 
+## Microoptimizaciones
+
+* [Microoptimizaciones](Mejoras%E2%80%90codigo)
+
 ## Retrospectiva
 
 https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
