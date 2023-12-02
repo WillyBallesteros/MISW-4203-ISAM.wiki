@@ -24,6 +24,10 @@
 
 * [Microoptimizaciones](https://github.com/WillyBallesteros/MISW-4203-ISAM/wiki/Mejoras-en-el-codigo-Sprint-3)
 
+## Buenas prácticas
+
+* [BuenasPracticas]()
+
 ## Retrospectiva
 
 https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
