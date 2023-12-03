@@ -12,6 +12,6 @@ Se realizó un análisis de accesibilidad en la aplicación con el objetivo de i
 
 El informe completo se puede descargar en el siguiente link:
 
-[Informe Accesibilidad](https://uniandes-my.sharepoint.com/:u:/g/personal/l_angelb_uniandes_edu_co/EXAPLecbm4xKgo1crJL1yeMBeLrtSbJ6lmBFiIDPQuAGpw?e=xTQf9Z)
+[Informe Accesibilidad](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13537700/results_Vinyls_Team_16_2023-12-02-18_26_59.zip)
 
 
