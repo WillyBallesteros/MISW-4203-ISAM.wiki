@@ -59,6 +59,7 @@ https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
 
 
 ### Diagrama de clases
+![class-diagram](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/f2358b71-0a80-4886-b3c0-74bbd92f37a1)
 
 ![class-diagram (3)](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/b473d53e-14fd-47e3-9efd-1fdd3c4aad8c)
 
