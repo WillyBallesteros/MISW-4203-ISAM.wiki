@@ -18,7 +18,7 @@
 
 ## Reporte perfilamiento app
 
-* [Descargar reporte](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EUk1UMSFLFhHqVAHQk49CuEBM2VbMbSPMyNY5n7VjurtCw?e=z2jbCK)
+* [Descargar reporte](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13537695/Reporte.perfilamiento.app.Vynilos.pdf)
 
 ## Microoptimizaciones
 
