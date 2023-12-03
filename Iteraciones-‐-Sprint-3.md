@@ -79,10 +79,16 @@ https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
 Se realizaron pruebas manuales para confirmar la internacionalización, cambiando el idioma con el dispositivo en ejecución y verificando el cambio en los textos y que las pruebas unitarias con expreso también se ejecutaron en todos los idiomas soportados.
 
 Ingles
+
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/a4d1be84-890b-4098-bd1b-f615b9e8dab6)
 
 Español
+
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/07064e3a-2167-4b60-b024-c3f64a8d0886)
+
+Portuges
+
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/e4e345eb-9061-4323-a9f5-a7be9beddb4d)
 
 
 
