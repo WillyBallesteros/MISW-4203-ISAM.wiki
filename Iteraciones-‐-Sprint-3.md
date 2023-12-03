@@ -59,7 +59,8 @@ https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
 
 
 ### Diagrama de clases
-<img width="684" alt="Screenshot 2023-11-05 at 17 40 23" src="https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/1aeaf2d0-6e42-4536-be00-b667c025ca3c">
+
+![class-diagram (3)](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124000087/b473d53e-14fd-47e3-9efd-1fdd3c4aad8c)
 
 
 ### Diagrama de paquetes
