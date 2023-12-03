@@ -20,3 +20,7 @@ Mejora de la Accesibilidad:
 
 Se utilizaron descriptores de contenido adecuadas a las vistas mediante atributos como contentDescription para mejorar la accesibilidad para usuarios con discapacidades visuales.
 Se valido que la aplicación sea compatible con lectores el lector de pantalla TalkBack.
+
+Internacionalización
+
+Se implementó la internacionalización de la aplicación colocando todos los textos como variables de recursos, configurando correctamente los atributos textDirection y textAligment de los componentes TextView, ofreciendo traducciones en inglés, español y portugués, siendo la primera la establecida por defecto, y habilitando en el manifest la bandera supportsRtl
