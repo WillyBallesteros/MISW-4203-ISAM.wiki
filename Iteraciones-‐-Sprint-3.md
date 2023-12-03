@@ -78,7 +78,11 @@ https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
 ### Ejecución de pruebas
 Se realizaron pruebas manuales para confirmar la internacionalización, cambiando el idioma con el dispositivo en ejecución y verificando el cambio en los textos y que las pruebas unitarias con expreso también se ejecutaron en todos los idiomas soportados.
 
+Ingles
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/a4d1be84-890b-4098-bd1b-f615b9e8dab6)
 
+
+Pruebas android studio
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/33a6b726-378d-48ee-ad16-73291fea7c22)
 
 
