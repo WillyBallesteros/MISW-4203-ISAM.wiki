@@ -81,6 +81,10 @@ Se realizaron pruebas manuales para confirmar la internacionalización, cambiand
 Ingles
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/a4d1be84-890b-4098-bd1b-f615b9e8dab6)
 
+Español
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/07064e3a-2167-4b60-b024-c3f64a8d0886)
+
+
 
 Pruebas android studio
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/33a6b726-378d-48ee-ad16-73291fea7c22)
