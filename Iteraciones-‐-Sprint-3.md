@@ -4,8 +4,6 @@
 
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/36f91e35-4ffe-4c21-86bb-d682296b68a5)
 
-
-
 ## APK
 
 * [Descargar APK](https://github.com/WillyBallesteros/MISW-4203-ISAM/blob/develop/app-release.apk)
@@ -18,7 +16,7 @@
 
 ## Reporte perfilamiento app
 
-* [Descargar reporte](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13537695/Reporte.perfilamiento.app.Vynilos.pdf)
+* [Descargar reporte](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13537801/Reporte.perfilamiento.app.Vynilos.1.pdf)
 
 ## Microoptimizaciones
 
