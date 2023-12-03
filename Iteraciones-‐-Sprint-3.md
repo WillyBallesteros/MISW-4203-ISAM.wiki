@@ -70,8 +70,7 @@ https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
 
 ## Estrategia de pruebas
 
-* [Descargar estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EXlSjoEio39BhiGxhH6cI3gBqvarcwQeC5XLU6PfegXlDg?e=eZB635)
-
+* [Descargar estrategia de pruebas](https://github.com/WillyBallesteros/MISW-4203-ISAM/files/13537697/Estrategia.de.pruebas.Vynils.pdf)
 
 ### Configuración Run/Debug
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/74012624-8536-4b83-9661-8a92bd5205c5)
