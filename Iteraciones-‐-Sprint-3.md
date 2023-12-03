@@ -75,5 +75,12 @@ https://miro.com/app/board/uXjVNKDxu4k=/?share_link_id=9441398330
 ### Configuración Run/Debug
 ![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/74012624-8536-4b83-9661-8a92bd5205c5)
 
+### Ejecución de pruebas
+Se realizaron pruebas manuales para confirmar la internacionalización, cambiando el idioma con el dispositivo en ejecución y verificando el cambio en los textos y que las pruebas unitarias con expreso también se ejecutaron en todos los idiomas soportados.
+
+
+![imagen](https://github.com/WillyBallesteros/MISW-4203-ISAM/assets/124172912/33a6b726-378d-48ee-ad16-73291fea7c22)
+
+
 
 
